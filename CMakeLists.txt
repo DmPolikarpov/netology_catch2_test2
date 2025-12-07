@@ -11,6 +11,8 @@ endif()
 
 project ("netology_catch2_test2")
 
+add_subdirectory(catch2)
+
 # Добавьте источник в исполняемый файл этого проекта.
 add_executable (netology_catch2_test2 "netology_catch2_test2.cpp" )
 
@@ -18,4 +20,4 @@ if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET netology_catch2_test2 PROPERTY CXX_STANDARD 20)
 endif()
 
-# TODO: Добавьте тесты и целевые объекты, если это необходимо.
+target_link_libraries(netology_catch2_test2 PRIVATE Catch2::Catch2 Catch2::Catch2WithMain)

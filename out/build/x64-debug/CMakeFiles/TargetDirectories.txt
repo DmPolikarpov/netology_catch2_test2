@@ -1,3 +1,9 @@
 C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/CMakeFiles/netology_catch2_test2.dir
 C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/CMakeFiles/edit_cache.dir
 C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/catch2/CMakeFiles/edit_cache.dir
+C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/catch2/CMakeFiles/rebuild_cache.dir
+C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/catch2/src/CMakeFiles/Catch2.dir
+C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/catch2/src/CMakeFiles/Catch2WithMain.dir
+C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/catch2/src/CMakeFiles/edit_cache.dir
+C:/Users/dpoli/source/repos/netology_catch2_test2/out/build/x64-debug/catch2/src/CMakeFiles/rebuild_cache.dir
